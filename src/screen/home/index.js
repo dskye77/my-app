@@ -1,8 +1,6 @@
-import React from "react";
+import Hero from "@/screen/home/components/Hero";
 
-import Hero from "./Hero";
-
-import Latest from "./Products";
+import Latest from "@/screen/home/components/Latest.jsx";
 
 export default function HomePage() {
   return (
